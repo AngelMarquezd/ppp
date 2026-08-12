@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formulario Azul Gris Elegante</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/fibonacci.js"></script>
+    <script src="js/primos.js"></script>
+</head>
+<body>
+    <div class="contpadre">
+        <div class="contenedor">
+            <h2>CALCULADORA</h2>
+
+            <input type="number" id="a" placeholder="Ingrese el primer valor..." align="center">
+            <br>
+            <input type="number" id="b" placeholder="Ingrese el segundo valor..." align="center">
+            <br>
+            <button onclick="calculadora('+','La suma es: ')">+</button>
+            <br><br>
+            <button onclick="calculadora('-','La resta es: ')">-</button><br><br>
+            <button onclick="calculadora('*','La multiplicacion es ')">*</button><br><br>
+            <button onclick="calculadora('/', 'La division es: ')">/</button>
+
+            <div id="res" style="color: white; text-align: center;">
+                --
+            </div>
+            <br>
+            <!--<button onclick="Fibonacci()">Procesar</button>-->
+        </div>
+        
+    </div>
+</body>
+</html>
+<script>
+    function calculadora(operacion, mensaje) {
+        const a = parseInt(document.getElementById("a").value);
+        const b = parseInt(document.getElementById("b").value);
+        let resultado;
+
+        switch (operacion) {
+            case '+':
+                resultado = a + b;
+                break;
+            case '-':
+                resultado = a - b;
+                break;
+            case '*':
+                resultado = a * b;
+                break;
+            case '/':
+                if (b !== 0) {
+                    resultado = a / b;
+                } else {
+                    resultado = 'Error: División por cero';
+                }
+                break;
+            default:
+                resultado = 'Operación no válida';
+    }
+
+    document.getElementById('res').innerText = mensaje + resultado;
+}
+</script>

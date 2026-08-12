@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Navbar Dark</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="brand">1ro de SISTEMAS > Math</div>
+    <div class="hamburger" onclick="document.querySelector('.navbar ul').classList.toggle('show')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="math.html">Matemáticos</a></li>
+      <li><a href="#">Proyectos</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="contpadre">
+    <div id="res">
+        ---
+        
+    </div>
+  </div>
+</body>
+</html>
+<script>
+    var res = Math.PI;
+    document.getElementById("res").innerText=res;
+</script>
